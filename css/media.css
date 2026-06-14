@@ -435,22 +435,6 @@ table {
     .dashboard {
         grid-template-columns: repeat(12, minmax(0px, 1fr));
     
-
-        /* grid-template-areas:
-            "activity activity activity activity transactions transactions transactions transactions transactions transactions transactions transactions"
-            "activity activity activity activity transactions transactions transactions transactions transactions transactions transactions transactions"
-            "activity activity activity activity transactions transactions transactions transactions transactions transactions transactions transactions"
-            "bills bills bills bills transactions transactions transactions transactions transactions transactions transactions transactions"
-            "bills bills bills bills transactions transactions transactions transactions transactions transactions transactions transactions"
-            "bills bills bills bills transactions transactions transactions transactions transactions transactions transactions transactions"
-            "budget budget budget budget  budget  budget income income income income payment payment"
-            "budget budget budget budget budget  budget income income income income payment payment"
-            "budget budget budget budget budget  budget income income income income payment payment"
-            " budget budget budget budget budget  budget account account  account account payment payment"
-            " budget budget budget budget budget  budget account account  account account payment payment"
-            " budget budget budget budget budget  budget account account  account account payment payment"
-        ; */
-
         grid-template-areas:
     "activity activity activity activity transactions transactions transactions transactions transactions transactions transactions transactions"
     "activity activity activity activity transactions transactions transactions transactions transactions transactions transactions transactions"
@@ -467,9 +451,6 @@ table {
     "budget budget budget budget account account account account payment payment payment payment"
     "budget budget budget budget account account account account payment payment payment payment"
     "budget budget budget budget account account account account payment payment payment payment";
-
-
-
 
     }
 
