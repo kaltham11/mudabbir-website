@@ -1,0 +1,545 @@
+@media (min-width:576px) {}
+
+@media (min-width:576px) {}
+
+@media (min-width:576px) {}
+
+/* /////////////////////////////// */
+@media (min-width:641px) {
+
+    .header_content {
+        padding: 24px;
+        gap: 0px;
+        flex-direction: row;
+        align-items: center;
+    }
+
+    .header_content_title {
+        width: auto;
+    }
+
+
+    .header_content_state {
+        display: flex;
+    }
+
+
+
+    .header_content_img {
+        justify-content: flex-end;
+        width: auto;
+    }
+
+
+    .right_info {
+        display: block;
+    }
+
+
+    .right_info .account_info {
+        display: block;
+
+    }
+
+
+    .button_online {
+        display: none;
+    }
+}
+
+@media (min-width:770px) {
+    aside {
+        display: flex;
+        flex-direction: column;
+        border-left: 1px solid #e5e7eb;
+        border-right: none;
+        left: auto;
+        right: 0;
+        background-color: #ffffff;
+    }
+
+    main {
+        padding: 32px;
+        margin-right: 64px;
+    }
+
+    /* ---------------------------------------- */
+
+    /* Header Section */
+    /* Sectin main header */
+    header {
+        margin-bottom: 40px;
+    }
+
+    .header_content {
+        align-items: center;
+        padding: 24px;
+        gap: 0px;
+    }
+
+    .header_content_title {
+        width: auto;
+        gap: 16px;
+    }
+
+    .header_content_icon {
+        width: 56px;
+        height: 56px;
+    }
+
+    .header_content_icon i {
+        font-size: 20px;
+        line-height: 1.4;
+    }
+
+    .header_content_text h1 {
+        font-size: 36px;
+        line-height: 1.11111;
+    }
+
+    .header_content_text p {
+        font-size: 14px;
+        line-height: 1.42857;
+    }
+
+    .header_content_state {
+        padding: 6px 12px;
+        display: flex;
+    }
+
+    .header_content_state_span {
+        font-size: 14px;
+        line-height: 1.42857;
+    }
+
+    .header_content_img {
+        justify-content: flex-end;
+        gap: 12px;
+        width: auto;
+    }
+
+    .header_content_icons {
+        gap: 8px;
+    }
+
+    .magnifying_icon,
+    .bell_icon {
+        width: 40px;
+        height: 40px;
+    }
+
+    .bell_icon i {
+        font-size: 16px;
+        line-height: 1.5;
+    }
+
+    .bell_icon span {
+        width: 16px;
+        height: 16px;
+    }
+
+    .profile_img {
+        padding: 16px;
+        gap: 12px;
+    }
+
+    .right_info {
+        display: block;
+    }
+
+    .right_info .name_info {
+        font-size: 14px;
+        line-height: 1.42857;
+    }
+
+    .right_info .account_info {
+        display: block;
+    }
+
+    .profile_img img {
+        width: 40px;
+        height: 40px;
+    }
+
+    .button_online {
+        display: none;
+    }
+
+    /*  summary_cards Section*/
+    .summary_cards {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+
+    .card .text_wight {
+        font-size: 24px;
+        line-height: 1.33333;
+    }
+
+    /* Dashboard Section */
+    .dashboard {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .dashboard {
+        display: grid;
+        grid-template-columns: repeat(12, minmax(0px, 1fr));
+        gap: 16px;
+
+        grid-template-areas:
+            "activity activity activity activity activity activity income income income income income income"
+            "activity activity activity activity activity activity income income income income income income"
+            "transactions transactions transactions transactions transactions transactions transactions transactions transactions transactions transactions transactions"
+            "transactions transactions transactions transactions transactions transactions transactions transactions transactions transactions transactions transactions"
+            "transactions transactions transactions transactions transactions transactions transactions transactions transactions transactions transactions transactions"
+            "transactions transactions transactions transactions transactions transactions transactions transactions transactions transactions transactions transactions"
+            "bills bills bills bills  bills  bills account account account account account account"
+            "bills bills bills bills  bills  bills account account account account account account"
+            "budget budget budget budget budget  budget payment payment payment payment payment payment"
+            "budget budget budget budget budget  budget payment payment payment payment payment payment"
+            "budget budget budget budget budget  budget payment payment payment payment payment payment"
+            "budget budget budget budget budget  budget payment payment payment payment payment payment"
+        ;
+
+
+    }
+
+    .activity {
+        grid-area: activity;
+    }
+
+    .transactions_card {
+        grid-area: transactions;
+    }
+
+    .bills_card {
+        grid-area: bills;
+    }
+
+    .budget_overview_cards {
+        grid-area: budget;
+    }
+
+    .income_expenses_card {
+        grid-area: income;
+    }
+
+    .payment_methods_card {
+        grid-area: payment;
+    }
+
+    .account_summary_card {
+        grid-area: account;
+    }
+
+    /* Activity Section */
+    .activity {
+        padding: 24px;
+    }
+
+    .activity_title h3 {
+        font-size: 18px;
+        line-height: 1.55556;
+    }
+
+    /* transactions_card */
+
+.transactions_card {
+    order: 3;
+     padding: 24px;
+    /* grid-row: span 2 / span 2;
+    grid-column: span 2 / span 2; */
+   
+}
+
+.transactions_card_title h3 {
+    font-size: 18px;
+    line-height: 1.42857;
+}
+
+.transactions_card_title span {
+    font-size: 14px;
+    line-height: 1.42857;
+}
+
+/* table */
+
+table {
+    font-size: 14px;
+    line-height: 1.42857;
+    height: fit-content;
+}
+
+/* --------budget_overview_cards Section---------- */
+.budget_overview_cards {
+    /* grid-row: span 4 / span 4;
+    grid-column: span 1 / span 1; */
+   height: fit-content;
+}
+
+.budget_overview_card_total {
+    flex-direction: column;
+}
+.budget_overview_card_label{
+    align-self: flex-start;
+}
+
+.budget_overview_card_remaining{
+   align-self: flex-end;
+}
+
+.budget_category_header {
+   flex-direction: column;
+}
+.budget_category_info {
+   align-self: flex-start;
+}
+.budget_category_summary {
+    align-self: flex-end;
+}
+/* last section  */
+.account_summary_card {
+    order: 3;
+}
+.account_summary_item {
+    flex-direction: column;
+}
+
+.account_summary_info {
+    align-self: flex-start;
+}
+
+.account_summary_balance {
+    align-self: flex-end;
+}
+
+/* income_expenses_card section  */
+.income_expenses_card {
+    order: 2;
+}
+
+/* payment_methods_card section */
+
+.payment_methods_card {
+   /* grid-row: span 2 / span 2;
+   grid-column: span 1 / span 1; */
+   height: fit-content;
+}
+
+}
+
+@media (min-width:1280px) {
+    aside {
+        width: 256px;
+        background-color: #fffffff2;
+        border-left: 1px solid rgb(229, 231, 235);
+    }
+
+    .sidebar {
+        padding: 24px;
+
+    }
+
+    .sidebar-logo {
+        justify-content: flex-start;
+    }
+
+    .sidebar-logo_icon {
+        width: 56px;
+        height: 56px;
+    }
+
+    .sidebar-logo_icon i {
+        font-size: 20px;
+        line-height: 1.4;
+    }
+
+    .sidebar-logo_title {
+        display: flex;
+        flex-direction: column
+    }
+
+    .sidebar-nav li .sidebar-nav_icon {
+        justify-content: flex-start;
+        padding-inline: 16px;
+    }
+
+    .sidebar-nav li .nav_text {
+        display: block;
+    }
+
+    .sidebar-nav li .sidebar-nav_icon,
+    .sidebar-nav_icon_two {
+        justify-content: flex-start;
+        padding-inline: 16px;
+    }
+
+
+    .sidebar-nav_icon_two:hover {
+        background-color: #fbf9fa;
+    }
+
+    .sidebar-nav_icon_two .nav_text_two {
+        display: block;
+    }
+
+    .sidebar-actions h3 {
+        display: block;
+    }
+
+    .sidebar-action-btn {
+        padding: 0.75rem;
+        justify-content: flex-start;
+    }
+
+    .sidebar-action-text {
+        display: block;
+    }
+
+    main {
+        margin-right: 256px;
+        padding: 32px;
+    }
+
+     /* Header section */
+
+    header {
+        margin-bottom: 40px;
+    }
+
+    .header_content {
+        flex-direction: row;
+    }
+
+    .header_content_state {
+        gap: 8px;
+    }
+
+
+    .profile_img {
+        padding-inline: 16px;
+        justify-content: space-between;
+    }
+
+
+    .right_info .account_info {
+        font-size: 14px;
+        line-height: 1.42857;
+
+    }
+     /*  summary_cards Section*/
+    .summary_cards {
+        grid-template-columns: repeat(3, minmax(0px, 1fr));
+        gap: 24px;
+    }
+    
+     .card .text_wight {
+        font-size: 36px;
+        line-height: 1.11111;
+    }
+    /* Dashboard Section */
+    .dashboard {
+        grid-template-columns: repeat(12, minmax(0px, 1fr));
+    
+
+        /* grid-template-areas:
+            "activity activity activity activity transactions transactions transactions transactions transactions transactions transactions transactions"
+            "activity activity activity activity transactions transactions transactions transactions transactions transactions transactions transactions"
+            "activity activity activity activity transactions transactions transactions transactions transactions transactions transactions transactions"
+            "bills bills bills bills transactions transactions transactions transactions transactions transactions transactions transactions"
+            "bills bills bills bills transactions transactions transactions transactions transactions transactions transactions transactions"
+            "bills bills bills bills transactions transactions transactions transactions transactions transactions transactions transactions"
+            "budget budget budget budget  budget  budget income income income income payment payment"
+            "budget budget budget budget budget  budget income income income income payment payment"
+            "budget budget budget budget budget  budget income income income income payment payment"
+            " budget budget budget budget budget  budget account account  account account payment payment"
+            " budget budget budget budget budget  budget account account  account account payment payment"
+            " budget budget budget budget budget  budget account account  account account payment payment"
+        ; */
+
+        grid-template-areas:
+    "activity activity activity activity transactions transactions transactions transactions transactions transactions transactions transactions"
+    "activity activity activity activity transactions transactions transactions transactions transactions transactions transactions transactions"
+    "activity activity activity activity transactions transactions transactions transactions transactions transactions transactions transactions"
+
+    "bills bills bills bills transactions transactions transactions transactions transactions transactions transactions transactions"
+    "bills bills bills bills transactions transactions transactions transactions transactions transactions transactions transactions"
+    "bills bills bills bills transactions transactions transactions transactions transactions transactions transactions transactions"
+
+    "budget budget budget budget income income income income payment payment payment payment"
+    "budget budget budget budget income income income income payment payment payment payment"
+    "budget budget budget budget income income income income payment payment payment payment"
+
+    "budget budget budget budget account account account account payment payment payment payment"
+    "budget budget budget budget account account account account payment payment payment payment"
+    "budget budget budget budget account account account account payment payment payment payment";
+
+
+
+
+    }
+
+      /* transactions_card */
+
+.transactions_card {
+    order: 2;  
+}
+
+/* table */
+
+table {
+    height: fit-content;
+}
+
+/* --------budget_overview_cards Section---------- */
+.budget_overview_cards {
+    /* grid-row: span 4 / span 4;
+    grid-column: span 1 / span 1; */
+   height: auto;
+}
+.budget_overview_card_total {
+    flex-direction: row;
+}
+   
+.budget_overview_card_label{
+    align-self: flex-start;
+}
+
+.budget_overview_card_remaining{
+   text-align: right;
+}
+   
+.budget_category_header {
+   flex-direction:row;
+}
+ 
+.budget_category_info {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+}
+.budget_category_summary {
+    text-align: right;
+}
+/* last section  */
+.account_summary_card {
+    order: 7;
+}
+.account_summary_item {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.account_summary_info {
+   align-self: center;
+}
+
+.account_summary_balance {
+     align-self: center;
+}
+
+
+
+}
